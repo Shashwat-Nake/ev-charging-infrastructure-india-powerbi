@@ -1,5 +1,4 @@
 # EV Charging Infrastructure Analysis Across India (Power BI) 
-# EV Charging Infrastructure Analysis — India (Power BI)
 
 An interactive Power BI dashboard analyzing electric vehicle (EV) charging station distribution, charger specifications, and regional infrastructure readiness across India.
 
